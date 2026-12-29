@@ -1,4 +1,4 @@
-package com.example.JobTracker;
+package com.hisarxt.jobtracker;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
